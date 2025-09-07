@@ -1,0 +1,19 @@
+# Keep the repo lean
+runs/
+wandb/
+__pycache__/
+*.log
+
+# Datasets (store elsewhere or keep a tiny sample only)
+train/
+valid/
+test/
+
+# Jupyter/OS noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Model artifacts (use LFS to track if you must commit)
+*.pt
+*.onnx
