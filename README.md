@@ -78,6 +78,7 @@ yolo mode=export task=detect model="best.pt" format=onnx
   - **Validation:** 1,002 images (+ labels)
   - **Test:** 547 images
 - Dataset configuration is specified in `data.yaml`.
+- Link to the entire dataset https://drive.google.com/file/d/1IhyVqJvJiCo8EP93CxBNzQCt37f2QbOD/view?usp=drive_link
 
 ```bash
 # One-time (per machine)
